@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Museum Visit Booking</title>
+
+    <style>
+        :root {
+            --primary: #f7aa03d3;
+        }
+
+      body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+    background-image: url("Backgroung image.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #222;
+}
+
+        header {
+            background: #000000;
+            color: white;
+            padding: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            margin: 10px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+            padding: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-btn {
+            background: #444;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        .nav-btn:hover {
+            background: var(--primary);
+        }
+
+        #home {
+            background-size: cover;
+            background-position: center;
+            padding: 70px 20px;
+            color: white;
+        }
+
+        .intro {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 30px;
+            max-width: 700px;
+        }
+
+        #home h1 {
+            font-size: 45px;
+        }
+
+        #home p {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            cursor: pointer;
+            min-height: 48px;
+        }
+
+        .btn:hover {
+            background: #124e47;
+        }
+
+        section {
+            padding: 30px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: var(--primary);
+            font-size: 35px;
+        }
+
+        #museum {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.7);
+            color:white;
+        }
+
+        #museum img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+        }
+
+        .museum-text {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .museum-text p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        #booking {
+            background: rgba(0, 0, 0, 0.7);
+            margin: 30px auto;
+            border-radius: 10px;
+        }
+
+        form {
+            max-width: 700px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .form-row div {
+            width: 50%;
+        }
+
+        #visit-info {
+            background: #e0eeea;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        #output {
+            background: #183d46;
+            color: white;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #183d46;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media screen and (max-width: 600px) {
+            nav {
+                display: block;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+            }
+
+            #home {
+                padding: 30px 15px;
+            }
+
+            #home h1 {
+                font-size: 30px;
+            }
+
+            .intro {
+                padding: 20px;
+            }
+
+            #museum {
+                display: block;
+            }
+
+            #museum img {
+                width: 100%;
+            }
+
+            .form-row {
+                display: block;
+            }
+
+            .form-row div {
+                width: 100%;
+            }
+
+            section h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>The City Museum</h2>
+
+            <ul>
+                <li><a href="#home" class="nav-btn">Home</a></li>
+                <li><a href="#museum" class="nav-btn">Museum</a></li>
+                <li><a href="#booking" class="nav-btn">Booking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div id="home">
+            <div class="intro">
+                <h1>The City Museum Visit Booking</h1>
+                <p>Explore the history, culture and art of our city. Plan a visit with your family or friends and discover something new.</p>
+                <button class="btn" id="infoBtn">Tap for Visit Info</button>
+            </div>
+        </div>
+
+        <section id="museum">
+            <div class="museum-text">
+                <h2>Explore Our Museum</h2>
+                <p>Welcome to the City Museum where you can explore historical objects, art, culture and learn about the history of our city.</p>
+
+                <p>Visitors can enjoy different exhibitions and spend time learning about the past. Students and families are welcome to visit.</p>
+
+                <p><b>Visiting Hours:</b> Sat and Sun 5PM TO 9PM</p>
+                <p><b>Location:</b> Main Location of city</p>
+            </div>
+
+            <div>
+                <picture>
+                    <source media="(max-width: 500px)" srcset="https://images.unsplash.com/photo-1566127992631-137a2f6c7b55?auto=format&fit=crop&w=500&q=70">
+                    <img src="E:\Projects\Museum Project CS420\Museum image.jpeg">
+                </picture>
+            </div>
+        </section>
+
+        <section id="booking">
+            <h2>For booking the Visit</h2>
+            <p> Enter your details to plan your museum visit.</p>
+
+            <form id="myform">
+                <label>Full Name</label>
+                <input type="text" name="fullname" placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+
+                <label>Mobile Number</label>
+                <input type="tel" name="mobile" placeholder="Enter mobile number" required>
+
+                <div class="form-row">
+                    <div>
+                        <label>Visit Date</label>
+                        <input type="date" name="date" required>
+                    </div>
+
+                    <div>
+                        <label>Number of Visitors</label>
+                        <input type="number" name="visitors" min="1" max="20" value="1" required>
+                    </div>
+                </div>
+
+                <label>Visit Session</label>
+                <select name="session" required>
+                    <option value="">Choose session</option>
+                    <option>Morning</option>
+                    <option>Afternoon</option>
+                </select>
+
+                <br><br>
+                <button class="btn" type="submit">Submit Booking</button>
+            </form>
+        </section>
+
+        <section id="visit-info">
+            <h2>Visit Information</h2>
+            <p>Click or touch the button to see museum information.</p>
+
+            <button class="btn" id="visitBtn">Show Information</button>
+
+            <div id="output">Information will appear here.</div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>The City Museum</p>
+        <p>Manager: Noorulain Jamil Shaikh</p>
+        <p>ID: BC240202910</p>
+    </footer>
+
+    <script>
+        const infoBtn = document.getElementById("infoBtn");
+        const visitBtn = document.getElementById("visitBtn");
+        const output = document.getElementById("output");
+        const myform = document.getElementById("myform");
+
+        infoBtn.addEventListener("click", function() {
+            output.innerHTML = "Museum is open for civilians! Sat and Sun 5pm to 9pm.";
+        });
+
+        visitBtn.addEventListener("pointerdown", function() {
+            output.innerHTML = "Welcome to Explore art and history of our city.";
+        });
+
+        myform.addEventListener("submit", function(e) {
+            e.preventDefault();
+            output.innerHTML = "Mission Succeeded.";
+        });
+    </script>
+
+</body>
+</html>
